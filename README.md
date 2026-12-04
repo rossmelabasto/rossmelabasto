@@ -69,17 +69,19 @@ Today I'm going fullstack and building **AI** into everything I do: into product
 | **CarX** (formerly Vulcano) | Multi-tenant SaaS for auto repair shops; lead frontend developer (944 of 1,131 commits). | Next.js · TypeScript · MUI · Redux |
 | **rOS** | My own Arch flavor, on its way to becoming a full distro: niri + DankMaterialShell, Limine, its own signed packages. | Arch · Shell · systemd |
 | **[repo.rossmel.com](https://github.com/rossmelabasto/ross_packages)** | One signed repository for pacman, APT and DNF (plus F-Droid), built by GitHub Actions; every package is tested on 6 distros before it ships. Anonymous download stats with a Cloudflare Worker. | GitHub Actions · Cloudflare Workers · D1 |
+| **[tools.rossmel.com](https://github.com/rossmelabasto/ross_tools)** | 17 free tools (QR, images, PDF, Word to PDF, text and code) that run in the browser, so the file never leaves your device; no sign-up, ES/EN. | Astro · TypeScript · WebAssembly · Web Workers |
+| **[claude-wrapped](https://github.com/rossmelabasto/ross_claude_wrapped)** | Your year with Claude Code as a Wrapped-style video and share cards, generated 100% on your machine; the counting code has no network access, enforced by a test. | Remotion · React · TypeScript · FluidSynth |
 
 > Several repos are private (client work or university projects) — full case studies live on the [portfolio](https://portfolio.rossmel.com/#work).
 
 ### ✍️ Latest articles
 
+- [A Wrapped-style video of your year with Claude Code that never leaves your machine](https://portfolio.rossmel.com/en/blog/claude-wrapped-local-video/)
+- [tools.rossmel.com: 17 free tools that don’t upload your files](https://portfolio.rossmel.com/en/blog/tools-that-dont-upload-your-files/)
 - [Exporting my Pokémon TCG Pocket collection: the computer drives the phone over adb](https://portfolio.rossmel.com/en/blog/exporting-my-tcg-pocket-collection/)
 - [record: recording the microphone from the terminal and transcribing it when you stop](https://portfolio.rossmel.com/en/blog/record-a-terminal-recorder/)
 - [Packaging a Python app for any Linux, with its own Python inside](https://portfolio.rossmel.com/en/blog/packaging-a-python-app-for-linux/)
 - [Counting how many people install my Linux programs without tracking anyone](https://portfolio.rossmel.com/en/blog/counting-downloads-without-tracking/)
-- [My music visualizer on Android: the same web app with Tauri v2](https://portfolio.rossmel.com/en/blog/the-visualizer-on-android-with-tauri/)
-- [Drawing above every window without blocking the mouse: an overlay on Linux (Wayland)](https://portfolio.rossmel.com/en/blog/click-through-overlay-on-wayland/)
 
 More on the **[blog](https://portfolio.rossmel.com/en/blog/)**.
 
