@@ -21,7 +21,7 @@ Today I'm going fullstack and building **AI** into everything I do: into product
 - 🌱 Currently deepening my backend: FastAPI, PostgreSQL, distributed systems
 - 👯 Looking to collaborate on RAG / LLM tooling and open-source dev tools
 - 💬 Ask me about React, Next.js, RAG/LLMs, or Linux
-- ⚡ Fun fact: I run a homelab with about twenty services and an AI agent that keeps it alive 24/7
+- ⚡ Fun fact: I run a homelab with about twenty services on an old Pentium, with no open ports
 
 - 🌐 Portfolio: **[portfolio.rossmel.com](https://portfolio.rossmel.com)**
 - 📄 Resume: **[cv.rossmel.com](https://cv.rossmel.com)**
@@ -69,19 +69,19 @@ Today I'm going fullstack and building **AI** into everything I do: into product
 | **CarX** (formerly Vulcano) | Multi-tenant SaaS for auto repair shops; lead frontend developer (944 of 1,131 commits). | Next.js · TypeScript · MUI · Redux |
 | **rOS** | My own Arch flavor, on its way to becoming a full distro: niri + DankMaterialShell, Limine, its own signed packages. | Arch · Shell · systemd |
 | **[repo.rossmel.com](https://github.com/rossmelabasto/ross_packages)** | One signed repository for pacman, APT and DNF (plus F-Droid), built by GitHub Actions; every package is tested on 6 distros before it ships. Anonymous download stats with a Cloudflare Worker. | GitHub Actions · Cloudflare Workers · D1 |
-| **[tools.rossmel.com](https://github.com/rossmelabasto/ross_tools)** | 17 free tools (QR, images, PDF, Word to PDF, text and code) that run in the browser, so the file never leaves your device; no sign-up, ES/EN. | Astro · TypeScript · WebAssembly · Web Workers |
+| **[tools.rossmel.com](https://github.com/rossmelabasto/ross_tools)** | Rossmel's Tools: 29 free tools (QR, images, PDF, Word to PDF, text and code) that run in the browser, so the file never leaves your device; also an offline Android app. ES/EN. | Astro · TypeScript · WebAssembly · Capacitor |
 | **[claude-wrapped](https://github.com/rossmelabasto/ross_claude_wrapped)** | Your year with Claude Code as a Wrapped-style video and share cards, generated 100% on your machine; the counting code has no network access, enforced by a test. | Remotion · React · TypeScript · FluidSynth |
 
 > Several repos are private (client work or university projects) — full case studies live on the [portfolio](https://portfolio.rossmel.com/#work).
 
 ### ✍️ Latest articles
 
-- [A Wrapped-style video of your year with Claude Code that never leaves your machine](https://portfolio.rossmel.com/en/blog/claude-wrapped-local-video/)
-- [tools.rossmel.com: 17 free tools that don’t upload your files](https://portfolio.rossmel.com/en/blog/tools-that-dont-upload-your-files/)
-- [Exporting my Pokémon TCG Pocket collection: the computer drives the phone over adb](https://portfolio.rossmel.com/en/blog/exporting-my-tcg-pocket-collection/)
-- [record: recording the microphone from the terminal and transcribing it when you stop](https://portfolio.rossmel.com/en/blog/record-a-terminal-recorder/)
-- [Packaging a Python app for any Linux, with its own Python inside](https://portfolio.rossmel.com/en/blog/packaging-a-python-app-for-linux/)
-- [Counting how many people install my Linux programs without tracking anyone](https://portfolio.rossmel.com/en/blog/counting-downloads-without-tracking/)
+- [My tools site as an Android app with Capacitor: what the WebView won't do on its own](https://portfolio.rossmel.com/en/blog/rossmels-tools-android-app/)
+- [I retired the AI agent that ran my home server (and the SMS gateway)](https://portfolio.rossmel.com/en/blog/retiring-the-ai-agent-from-my-server/)
+- [Putting a password on a PDF without uploading it: QPDF compiled to WebAssembly](https://portfolio.rossmel.com/en/blog/pdf-password-in-the-browser/)
+- [Word to PDF without uploading the file: LibreOffice compiled to WebAssembly, inside the browser](https://portfolio.rossmel.com/en/blog/word-to-pdf-in-the-browser/)
+- [A Linux boot with its own identity: random backgrounds in Limine and a matching Plymouth](https://portfolio.rossmel.com/en/blog/ros-boot-limine-and-plymouth/)
+- [Chaining tools in the browser: flows that convert, merge and extract without uploading anything](https://portfolio.rossmel.com/en/blog/chaining-tools-in-the-browser/)
 
 More on the **[blog](https://portfolio.rossmel.com/en/blog/)**.
 
